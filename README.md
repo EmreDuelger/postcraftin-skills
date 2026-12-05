@@ -1,5 +1,7 @@
 # postcraftin-skills
 
+[![skills.sh](https://skills.sh/b/EmreDuelger/postcraftin-skills)](https://skills.sh/emreduelger/postcraftin-skills)
+
 OpenCode-Skills für Postcraftin. Installation:
 
     npx skills add EmreDuelger/postcraftin-skills -a opencode
